@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-airbnb: #FF385C;
+  --color-airbnb-hover: #E31C5F;
+  --color-surface: #f9f9f9;
+  --color-surface-container: #eeeeee;
+  --color-surface-low: #f3f3f3;
+  --font-manrope: "Manrope", sans-serif;
+}
+
+:root {
+  --primary: #FF385C;
+  --primary-container: #E31C5F;
+  --surface: #f9f9f9;
+  --surface-container-low: #f3f3f3;
+  --surface-container-lowest: #ffffff;
+  --on-surface-variant: #5c3f41;
+  --outline-variant: rgba(144, 111, 112, 0.15);
+  
+  background-color: var(--surface);
+  color: #1a1c1c;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, .font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for clean Airbnb vibe */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e2e2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #dadada;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Ambient Shadow */
+.shadow-ambient {
+  box-shadow: 0 20px 40px -12px rgba(144, 111, 112, 0.08);
+}
+
+/* No-Line Rule: Use background shifts instead of borders */
+.no-line-container {
+  background: var(--surface-container-low);
+  border: none !important;
+}
+
+.tonal-card {
+  background: var(--surface-container-lowest);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tonal-card:hover {
+  box-shadow: 0 24px 48px -12px rgba(144, 111, 112, 0.12);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Custom Scrollbar for Modal Content */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Forensic Scanning Animation Utilities */
+.forensic-scan-line {
+  background: linear-gradient(to bottom, transparent, var(--color-airbnb), transparent);
+  box-shadow: 0 0 20px var(--color-airbnb);
+}
